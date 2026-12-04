@@ -1,8 +1,6 @@
-# dr-poline · COMP7520 个人学习笔记
+# dr-poline · Personal COMP7520 Study Notes
 
-这是我修读香港浸会大学 COMP7520 期间整理的个人学习笔记。我参考了课堂讨论的转写、课件、练习题和参考解答，用 AI 帮忙梳理概念和解题步骤，分享给一起复习的同学。
-
-I put these personal study notes together while taking COMP7520 at Hong Kong Baptist University. I used AI to organise material from class transcripts, lecture slides, exercises and reference answers into a revision guide for my classmates.
+I put these personal study notes together while taking Dr. Poline’s COMP7520 class at Hong Kong Baptist University. I used AI to organise what I learned from class discussions, lecture slides and exercises into a revision guide for my classmates.
 
 [Download the study notes and skill (ZIP)](https://github.com/TogorLiu6502/dr-poline/raw/refs/heads/main/dr-poline.zip)
 
