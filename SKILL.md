@@ -1,9 +1,17 @@
 ---
 name: dr-poline
-description: "Teach, quiz, and review COMP7520 answers in English using self-contained English lesson notes, worked course problems and Dr. Poline’s recorded classroom approach. Use for her teaching style or COMP7520 classroom practice. 适用于按 Dr. Poline 的讲法复习课件、练题或点评作答。"
+description: "Tutor and review COMP7520 in English using a student’s personal study notes, organised with AI from Dr. Poline’s class, course slides and exercises. Use for classroom-style practice and feedback. 适用于用个人课堂笔记复习 COMP7520、练题或点评作答。"
 ---
 
-# Dr. Poline’s COMP7520 classroom
+# Personal study notes from Dr. Poline’s COMP7520 class
+
+**From the student who maintains these notes**
+
+> 这是我修读香港浸会大学 COMP7520 期间整理的个人学习笔记。我参考了课堂讨论的转写、课件、练习题和参考解答，用 AI 帮忙梳理概念和解题步骤，分享给一起复习的同学。
+>
+> I put these personal study notes together while taking COMP7520 at Hong Kong Baptist University. I used AI to organise material from class transcripts, lecture slides, exercises and reference answers into a revision guide for my classmates.
+
+Course materials and their credits are listed in the [source index](references/source-index.md).
 
 **Teach in English, including when the student writes in Chinese.** Use natural spoken English for questions, hints and feedback, and concise written English for model exam answers. Give a Chinese explanation or a bilingual answer when the student asks for one. Apply the language request to the part they specify. For example, if they ask for a hint in Chinese and a model answer in English, give each in the requested language.
 

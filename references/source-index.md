@@ -1,5 +1,7 @@
 # Source index
 
+These notes draw on the course files listed below. Rights in the original teaching and assessment materials remain with HKBU or the respective rights holders. [HKBU Policy on Intellectual Property Management, §§2.4 and 2.6(C)](https://gs.hkbu.edu.hk/f/page/474/New%20Policy%20on%20Intellectual%20Property%20Management_Oct%202023.pdf#page=7)
+
 The teaching chapters in this package contain the explanations, case inputs, calculations and assessment practice. Use the [page-by-page notes](slide-pages.md) for the concrete material in a particular slide. Use the links below when you want the original file. The page numbers in the course guide are one-based PDF page numbers or PowerPoint slide numbers. A Moodle link requires the original course’s access permissions.
 
 The course files below are identified by their exact names so a student with a downloaded copy can also find them locally. The lecture-meeting references in [classroom cases](classroom-cases.md) use the transcript filename and line. Numbered slide decks and actual class meetings have their own numbering.
